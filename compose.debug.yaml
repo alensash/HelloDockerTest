@@ -1,0 +1,7 @@
+version: '3.8'
+services:
+  helloworld-app:
+    build: .
+    ports:
+      - "8001:8001"
+    restart: unless-stopped
