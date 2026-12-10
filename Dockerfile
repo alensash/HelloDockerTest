@@ -22,8 +22,8 @@ COPY --from=backend-build /out .
 # Copy compiled React files into the C# wwwroot folder
 COPY --from=frontend-build /app/frontend/dist ./wwwroot
 
-EXPOSE 8080
-ENV ASPNETCORE_URLS=http://+:8080
+EXPOSE 8001
+ENV ASPNETCORE_URLS=http://+:8001
 ENV ASPNETCORE_ENVIRONMENT=Production
 
 # Replace 'backend.dll' with the actual name of your compiled dll if it differs
