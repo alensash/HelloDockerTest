@@ -8,4 +8,10 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
+  server: {
+    proxy: {
+      // This tells local Vite to forward /api calls to your C# backend
+      '/api': 'http://localhost:8001' 
+    }
+  }
 })
